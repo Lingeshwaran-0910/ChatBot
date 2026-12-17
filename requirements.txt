@@ -1,0 +1,5 @@
+streamlit
+pydantic-ai
+groq
+tavily-python
+python-dotenv
