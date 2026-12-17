@@ -5,8 +5,8 @@ from pydantic_ai.common_tools.tavily import tavily_search_tool
 
 load_dotenv()
 
-Groq_Api_Key = os.getenv("Groq_Api_Key")
-Tavily_Api_key = os.getenv("Tavily_Api_key")
+Groq_Api_Key = os.getenv("GROQ_API_KEY")
+Tavily_Api_key = os.getenv("TAVILY_API_KEY")
 
 agent = Agent(
     'groq:openai/gpt-oss-20b',
